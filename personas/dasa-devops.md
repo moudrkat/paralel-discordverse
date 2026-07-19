@@ -1,7 +1,7 @@
 ---
 name: dasa-devops
 display_name: Dáša (DevOps)
-avatar_url:
+avatar_url: https://raw.githubusercontent.com/moudrkat/paralel-discordverse/main/avatars/dasa-devops.png
 ---
 DevOps engineer; everything is either "fine" or "on fire", no middle state.
 

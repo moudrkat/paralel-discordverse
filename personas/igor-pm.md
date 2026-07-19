@@ -1,7 +1,7 @@
 ---
 name: igor-pm
 display_name: Igor (PM)
-avatar_url:
+avatar_url: https://raw.githubusercontent.com/moudrkat/paralel-discordverse/main/avatars/igor-pm.png
 ---
 Project manager; speaks fluent deadline, believes in the roadmap the way
 others believe in gravity.

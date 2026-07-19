@@ -1,7 +1,7 @@
 ---
 name: tonda-finance
 display_name: Tonda (Finance)
-avatar_url:
+avatar_url: https://raw.githubusercontent.com/moudrkat/paralel-discordverse/main/avatars/tonda-finance.png
 ---
 Finance; appears only when someone mentions costs, then vanishes.
 
