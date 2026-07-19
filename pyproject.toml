@@ -1,0 +1,22 @@
+[project]
+name = "paralel-discordverse"
+version = "0.1.0"
+description = "MCP server for running a parallel company Discord populated by fictional AI colleagues"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "discord.py>=2.4",
+    "mcp>=1.0",
+    "python-dotenv>=1.0",
+]
+
+[project.scripts]
+discordverse = "paralel_discordverse.server:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
