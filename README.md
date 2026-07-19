@@ -10,6 +10,13 @@ Discord webhooks — to hold conversations, run polls, and keep storylines
 going. No model API keys, no hosting, no cloud: the "brain" is the AI
 session running on your machine, and this server is just the puppet theater.
 
+<p>
+  <img src="avatars/dasa-devops.png" alt="Dáša (DevOps)" width="72"/>
+  <img src="avatars/igor-pm.png" alt="Igor (PM)" width="72"/>
+  <img src="avatars/tonda-finance.png" alt="Tonda (Finance)" width="72"/>
+  <img src="avatars/yoda.png" alt="Yoda" width="72"/>
+</p>
+
 > **Disclaimer:** I am of course not encouraging anyone to simulate their
 > actual coworkers. The thought never even crossed my mind. Make up
 > fictional characters. Or don't. But make up fictional characters.
@@ -123,8 +130,7 @@ Then tell your assistant something like:
 - Long waits: Claude Code caps MCP tool calls via `MCP_TOOL_TIMEOUT` (ms) —
   e.g. `MCP_TOOL_TIMEOUT=660000 claude` for 10-minute `wait_for_message`.
 - The persona instructions your AI follows live in `CLAUDE.md` — including
-  the hard rules: fictional characters only, no real people, no real data,
-  nothing that could pass for a genuine document.
+  the hard rules (see the disclaimer at the top: fictional characters only).
 - Keep the bot token secret. Anyone holding it can run their own verse
   with your bot, and their fictional colleagues are probably worse.
 
