@@ -125,6 +125,22 @@ Then tell your assistant something like:
   outgoing, and the bot automatically leaves any server that hosts none of
   its allowlisted channels.
 
+## The same colleague, in the flesh
+
+Your personas don't have to live only in Discord. The sibling project
+[replace-me](https://github.com/moudrkat/replace-me) gives a character a
+physical body: an animated face on a meeting-room screen, fully local
+ears (whisper on your CPU), a local model as the standing brain, meeting
+minutes, and consent-gated handoffs to your agent session — plus a
+replacement-progress bar that never quite reaches 100 %.
+
+The two projects share the persona file format on purpose. Copy a
+persona from `personas/` into replace-me as its `CHARACTER.md` (or the
+other way around — extra keys are ignored by whichever side doesn't use
+them) and the same fictional colleague heckles your standup in the
+morning and your Discord in the afternoon. One personality, one markdown
+file, two bodies.
+
 ## Notes
 
 - Long waits: Claude Code caps MCP tool calls via `MCP_TOOL_TIMEOUT` (ms) —
